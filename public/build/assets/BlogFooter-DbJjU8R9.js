@@ -1,0 +1,1 @@
+import"./rolldown-runtime-QTnfLwEv.js";import{Nn as e}from"./lucide-icons-DFdx9bL3.js";import{t}from"./vendor-react-DNskHvWN.js";import{t as n}from"./HomeFooter-DrVMlpld.js";e();var r=t();function i(e){return(0,r.jsx)(n,{...e})}export{i as t};

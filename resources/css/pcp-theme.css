@@ -1,0 +1,380 @@
+/* ==========================================================================
+   PCP Sikar Canonical Design System — Top 5 Brand Colors & Google Outfit Font
+   Single Source of Truth shared by both App (app.css) and Home (home.pcss)
+   ========================================================================== */
+
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/500.css';
+@import '@fontsource/outfit/600.css';
+@import '@fontsource/outfit/700.css';
+@import '@fontsource/outfit/800.css';
+@import '@fontsource/outfit/900.css';
+
+:root {
+  /* Top 5 Brand Palette */
+  --pcp-purple: #280063;
+  --pcp-purple-hover: #360082;
+  --pcp-purple-deep: #1b0045;
+  --pcp-lavender: #D8CCFC;
+  --pcp-lavender-light: #E0DCFF;
+  --pcp-crimson: #990100;
+  --pcp-gold: #FFCC00;
+  --pcp-gold-hover: #E6B800;
+
+  /* Semantic Theme Bindings */
+  --primary: var(--pcp-purple);
+  --primary-hover: var(--pcp-purple-hover);
+  --primary-rgb: 40, 0, 99;
+  --accent-orange: var(--pcp-gold);
+  --accent-orange-hover: var(--pcp-gold-hover);
+  --accent-orange-rgb: 255, 204, 0;
+  --accent-gold: var(--pcp-gold);
+  --accent-yellow: var(--pcp-gold);
+  --accent-crimson: var(--pcp-crimson);
+
+  /* Surfaces & Black/Charcoal Copy */
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --paragraph: #1e293b;
+  --muted: #f4f2ff;
+  --muted-foreground: #334155;
+  --accent: #E0DCFF;
+  --border: #D8CCFC;
+  --radius: 1rem;
+  --font-sans: 'Outfit', system-ui, -apple-system, sans-serif;
+  --glass: rgba(255, 255, 255, 0.90);
+  --glass-border: rgba(216, 204, 252, 0.75);
+  --shadow: 0 10px 25px -5px rgba(40, 0, 99, 0.08), 0 4px 10px -4px rgba(40, 0, 99, 0.04);
+  --header-height: 60px;
+}
+
+.dark {
+  --background: #140033;
+  --foreground: #fcfaff;
+  --muted: #280063;
+  --muted-foreground: #D8CCFC;
+  --border: #360082;
+}
+
+::selection {
+  background: rgba(255, 204, 0, 0.35);
+  color: #280063;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    overflow-y: scroll;
+    font-size: 16px;
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    max-width: 100vw;
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    background-color: var(--background);
+    color: var(--foreground);
+    line-height: 1.65;
+    letter-spacing: normal;
+    word-spacing: normal;
+    -webkit-font-smoothing: auto;
+    -moz-osx-font-smoothing: auto;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font-family: var(--font-sans) !important;
+  }
+
+  button {
+    outline: none !important;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img,
+  video,
+  iframe,
+  canvas,
+  svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: normal;
+    word-spacing: normal;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+}
+
+/* Remove default focus outline globally without killing utility margins */
+*:focus {
+  outline: none !important;
+}
+
+/* Google Official Outfit proportions: prevent negative tracking from cramming letters */
+.tracking-tight,
+.tracking-tighter {
+  letter-spacing: 0 !important;
+}
+
+/* Cap extreme 900 black weight to crisp 800 so heavy strokes keep breathing room */
+.font-extrabold,
+.font-black {
+  font-weight: 800;
+}
+
+/* Google Outfit Small Label & Pill Refinement:
+   Geometric Outfit strokes look boxy/heavy at 10-12px with 700-900 weight or ALL CAPS.
+   Normalize small pills, badges, tags & micro-labels inside content sections to crisp 13px Medium (500). */
+main :is(span, div, p, a, label, button):is(.rounded-full, .rounded-md, .rounded-lg):is(.text-xs, [class*="text-[11px]"], [class*="text-[10px]"]) {
+  font-size: 0.8125rem !important;
+  line-height: 1.4 !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+}
+
+main :is(span, div, p, label):is(.text-xs, [class*="text-[11px]"], [class*="text-[10px]"]):is(.font-bold, .font-extrabold, .font-black):not(.tabular-nums) {
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+}
+
+/* Preserve tiny labels on decorative 96px moving background cards inside Hero */
+.animate-bg-row-1 span,
+.animate-bg-row-2 span,
+.animate-bg-row-3 span {
+  font-size: 0.625rem !important;
+  font-weight: 600 !important;
+  letter-spacing: normal !important;
+}
+
+/* Readable medium-body sizing across content sections (consistent <p>, <li>, normal text) */
+main p:not([class*="line-clamp-"]):not(.truncate),
+section p:not([class*="line-clamp-"]):not(.truncate),
+article p:not([class*="line-clamp-"]):not(.truncate),
+main li:not(.truncate),
+section li:not(.truncate),
+article li:not(.truncate) {
+  font-size: max(0.9375rem, 1em);
+  line-height: 1.68;
+  text-shadow: none;
+}
+
+main p.text-xs:not([class*="line-clamp-"]):not(.truncate),
+section p.text-xs:not([class*="line-clamp-"]):not(.truncate),
+article p.text-xs:not([class*="line-clamp-"]):not(.truncate),
+main p.text-\[11px\]:not([class*="line-clamp-"]):not(.truncate),
+section p.text-\[11px\]:not([class*="line-clamp-"]):not(.truncate),
+main p.text-\[11\.5px\]:not([class*="line-clamp-"]):not(.truncate),
+section p.text-\[11\.5px\]:not([class*="line-clamp-"]):not(.truncate),
+main p.text-\[12px\]:not([class*="line-clamp-"]):not(.truncate),
+section p.text-\[12px\]:not([class*="line-clamp-"]):not(.truncate) {
+  font-size: 0.9375rem !important;
+  line-height: 1.68 !important;
+}
+
+p.text-slate-600,
+p.text-slate-500,
+p.text-slate-400 {
+  color: #334155;
+}
+
+/* Canonical Button Typography & Theme Consistency */
+button[class*="bg-[#280063]"],
+a[class*="bg-[#280063]"],
+button[class*="bg-[#2e0854]"],
+a[class*="bg-[#2e0854]"],
+button[class*="bg-[#360082]"],
+a[class*="bg-[#360082]"],
+button[class*="bg-[#3b0764]"],
+a[class*="bg-[#3b0764]"] {
+  font-family: var(--font-sans) !important;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+button[class*="bg-[#280063]"][class*="px-4"],
+button[class*="bg-[#280063]"][class*="px-5"],
+button[class*="bg-[#280063]"][class*="px-6"],
+a[class*="bg-[#280063]"][class*="px-4"],
+a[class*="bg-[#280063]"][class*="px-5"],
+a[class*="bg-[#280063]"][class*="px-6"],
+button[class*="bg-[#2e0854]"][class*="px-4"],
+button[class*="bg-[#2e0854]"][class*="px-5"],
+button[class*="bg-[#2e0854]"][class*="px-6"],
+a[class*="bg-[#2e0854]"][class*="px-4"],
+a[class*="bg-[#2e0854]"][class*="px-5"],
+a[class*="bg-[#2e0854]"][class*="px-6"] {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  font-family: var(--font-sans) !important;
+  contain: layout;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.btn-primary,
+.btn-brand-navy,
+a.btn-brand-navy,
+button.btn-brand-navy {
+  background-color: var(--pcp-purple) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--pcp-purple) !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(40, 0, 99, 0.16) !important;
+}
+
+.btn-primary:hover,
+.btn-brand-navy:hover,
+a.btn-brand-navy:hover,
+button.btn-brand-navy:hover {
+  background-color: var(--pcp-purple-hover) !important;
+  border-color: var(--pcp-purple-hover) !important;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+.btn-amber,
+a.btn-amber,
+button.btn-amber,
+.btn-brand-yellow,
+a.btn-brand-yellow,
+button.btn-brand-yellow,
+.btn-brand-orange,
+a.btn-brand-orange,
+button.btn-brand-orange,
+.btn-brand-primary,
+a.btn-brand-primary,
+button.btn-brand-primary {
+  background-color: var(--pcp-gold) !important;
+  color: var(--pcp-purple) !important;
+  border: 1px solid var(--pcp-gold) !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(40, 0, 99, 0.14) !important;
+}
+
+.btn-amber:hover,
+a.btn-amber:hover,
+button.btn-amber:hover,
+.btn-brand-yellow:hover,
+a.btn-brand-yellow:hover,
+button.btn-brand-yellow:hover,
+.btn-brand-orange:hover,
+a.btn-brand-orange:hover,
+button.btn-brand-orange:hover,
+.btn-brand-primary:hover,
+a.btn-brand-primary:hover,
+button.btn-brand-primary:hover {
+  background-color: var(--pcp-gold-hover) !important;
+  border-color: var(--pcp-gold-hover) !important;
+  color: var(--pcp-purple-deep) !important;
+  transform: translateY(-1px);
+}
+
+.btn-brand-purple,
+a.btn-brand-purple,
+button.btn-brand-purple,
+.btn-brand-secondary,
+a.btn-brand-secondary,
+button.btn-brand-secondary {
+  background-color: #ffffff !important;
+  color: var(--pcp-purple) !important;
+  border: 1px solid var(--pcp-lavender) !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(40, 0, 99, 0.06) !important;
+}
+
+.btn-brand-purple:hover,
+a.btn-brand-purple:hover,
+button.btn-brand-purple:hover,
+.btn-brand-secondary:hover,
+a.btn-brand-secondary:hover,
+button.btn-brand-secondary:hover {
+  background-color: var(--pcp-lavender-light) !important;
+  border-color: var(--pcp-purple) !important;
+  color: var(--pcp-purple) !important;
+  transform: translateY(-1px);
+}
+
+.glass-panel {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card-hover {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 20px 25px -5px rgba(40, 0, 99, 0.14), 0 8px 10px -6px rgba(40, 0, 99, 0.08);
+  border-color: var(--pcp-purple);
+  will-change: transform;
+}
+
+.card-hover:not(:hover) {
+  will-change: auto;
+}

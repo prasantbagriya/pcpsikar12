@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /submit
+Disallow: /settings
+Disallow: /modqueue
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://sikareducationhub.com/sitemap.xml
+Sitemap: https://sikareducationhub.com/sitemap_index.xml
+Sitemap: https://sikareducationhub.com/news-sitemap.xml

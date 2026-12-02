@@ -1,0 +1,1 @@
+import{n as e,t}from"./vendor-react-DNskHvWN.js";import{t as n}from"./Welcome-Buq3cG8I.js";var r=e(),i=t(),a=document.getElementById(`home-app`),o=document.getElementById(`home-props`);a&&o&&(0,r.createRoot)(a).render((0,i.jsx)(n,{...JSON.parse(o.textContent||`{}`)}));
