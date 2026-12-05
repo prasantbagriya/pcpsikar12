@@ -8,7 +8,7 @@ export default function SeoMeta({ meta }) {
     const finalDescription = meta.description || 'Sikar Education Hub brings you the latest education news, exam results, Olympiads, coaching updates, and school information from Sikar and beyond. Our goal is to provide students and parents with simple, useful, and reliable education updates in one place. Stay informed with clear and relevant content to make better academic decisions.';
     const finalOgTitle = meta.og_title || finalTitle;
     const finalOgDesc = meta.og_description || finalDescription;
-    const finalRobots = meta.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+    const finalRobots = 'noindex, nofollow';
     const finalUrl = meta.url || (typeof window !== 'undefined' ? window.location.href : '');
     const finalType = meta.type || 'website';
     const finalOgImage = meta.og_image || '';

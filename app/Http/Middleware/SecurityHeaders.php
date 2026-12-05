@@ -23,9 +23,7 @@ class SecurityHeaders
         $response->headers->set('Referrer-Policy', 'strict-origin-when-cross-origin');
         $response->headers->set('Permissions-Policy', 'geolocation=(), microphone=(), camera=()');
 
-        if (\App\Http\Controllers\ResultController::isLegacyNoIndexPath($request->path())) {
-            $response->headers->set('X-Robots-Tag', 'noindex, nofollow');
-        }
+        $response->headers->set('X-Robots-Tag', 'noindex, nofollow');
 
         return $response;
     }

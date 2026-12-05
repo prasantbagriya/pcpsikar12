@@ -4,8 +4,8 @@
   ],
   "node_modules/laravel-vite-plugin/inertia-helpers/index.js": [],
   "resources/css/app.css": [
-    "/build/assets/PostForm-B4jRkXiQ.js",
-    "/build/assets/PostForm-LYdLgYSS.css",
+    "/build/assets/PostForm-B97IjnU7.js",
+    "/build/assets/PostForm-CzMzupqY.css",
     "/build/assets/outfit-latin-ext-400-normal-5tcqmc2S.woff2",
     "/build/assets/outfit-latin-ext-400-normal-DHm7mdGe.woff",
     "/build/assets/outfit-latin-400-normal-BGsTXAXT.woff2",
@@ -98,7 +98,7 @@
     "/build/assets/GlobalNavbar-_XrXg-g1.js"
   ],
   "resources/js/NextComponents/SeoMeta.jsx": [
-    "/build/assets/SeoMeta-DZtUMvKs.js"
+    "/build/assets/SeoMeta-CjfqolT9.js"
   ],
   "resources/js/NextComponents/UI.tsx": [
     "/build/assets/UI-CHKl6IMd.js"
@@ -167,8 +167,8 @@
     "/build/assets/Index-ll9CwG5T.js"
   ],
   "resources/js/Pages/Admin/PostForm.tsx": [
-    "/build/assets/PostForm-B4jRkXiQ.js",
-    "/build/assets/PostForm-LYdLgYSS.css",
+    "/build/assets/PostForm-B97IjnU7.js",
+    "/build/assets/PostForm-CzMzupqY.css",
     "/build/assets/outfit-latin-ext-400-normal-5tcqmc2S.woff2",
     "/build/assets/outfit-latin-ext-400-normal-DHm7mdGe.woff",
     "/build/assets/outfit-latin-400-normal-BGsTXAXT.woff2",
@@ -195,10 +195,10 @@
     "/build/assets/outfit-latin-900-normal-DBTzQ72N.woff"
   ],
   "resources/js/Pages/Admin/Posts/Edit.jsx": [
-    "/build/assets/Edit-DkvL6xgY.js"
+    "/build/assets/Edit-BuGnWbhw.js"
   ],
   "resources/js/Pages/Admin/Posts/New.jsx": [
-    "/build/assets/New-CUJZSQ-W.js"
+    "/build/assets/New-BgssloQ0.js"
   ],
   "resources/js/Pages/Admin/SearchConsole/Index.jsx": [
     "/build/assets/Index-CiB-TMzA.js"
@@ -255,16 +255,16 @@
     "/build/assets/VerifyEmail-DSzQviv5.js"
   ],
   "resources/js/Pages/Author/Index.jsx": [
-    "/build/assets/Index-Bn6avIns2.js"
+    "/build/assets/Index-DYikRrbo2.js"
   ],
   "resources/js/Pages/Author/Show.jsx": [
-    "/build/assets/Show-Cu6jrmAp.js"
+    "/build/assets/Show-CpcY6DcK.js"
   ],
   "resources/js/Pages/Blog/Index.jsx": [
-    "/build/assets/Index-CbjTVOwp.js"
+    "/build/assets/Index-C5CxInEn.js"
   ],
   "resources/js/Pages/Blog/Show.jsx": [
-    "/build/assets/Show-CvRVy8A1.js"
+    "/build/assets/Show-128Xl0cT.js"
   ],
   "resources/js/Pages/Business/Create.jsx": [
     "/build/assets/Create-UbAqWnSK.js"
@@ -273,10 +273,10 @@
     "/build/assets/Edit-DgXEKd5y.js"
   ],
   "resources/js/Pages/Category/Index.jsx": [
-    "/build/assets/Index-D6c8LYP7.js"
+    "/build/assets/Index-C642YO_5.js"
   ],
   "resources/js/Pages/Category/Show.jsx": [
-    "/build/assets/Show-B2BOZ9Le.js"
+    "/build/assets/Show-BdqSeIEH.js"
   ],
   "resources/js/Pages/Community/Create.jsx": [
     "/build/assets/Create-C5Bm1hPF.js"
@@ -303,7 +303,7 @@
     "/build/assets/Dashboard-Bev2GkH-.js"
   ],
   "resources/js/Pages/Gallery/Index.jsx": [
-    "/build/assets/Index-B98yvZcx.js"
+    "/build/assets/Index-BfC81r-6.js"
   ],
   "resources/js/Pages/HomeComponents/BlogSection.jsx": [
     "/build/assets/BlogSection-CLssNMpm.js"
@@ -483,19 +483,19 @@
     "/build/assets/UpdateProfileInformationForm-C_U-ecK_.js"
   ],
   "resources/js/Pages/Results/ExamYearwise.jsx": [
-    "/build/assets/ExamYearwise-rAgH2aPG.js"
+    "/build/assets/ExamYearwise-CWHGWiqT.js"
   ],
   "resources/js/Pages/Results/Index.jsx": [
-    "/build/assets/Index-D7nzxqSx.js"
+    "/build/assets/Index-D7OV0pgn.js"
   ],
   "resources/js/Pages/Results/JeeMain.jsx": [
-    "/build/assets/JeeMain-pmmW3H9Y.js"
+    "/build/assets/JeeMain-CvVIRczr.js"
   ],
   "resources/js/Pages/Results/JeeMain2026.jsx": [
-    "/build/assets/JeeMain2026-5FyUSjCo.js"
+    "/build/assets/JeeMain2026-BOjc0e1B.js"
   ],
   "resources/js/Pages/Results/LegacyNoIndex.jsx": [
-    "/build/assets/LegacyNoIndex-BcDnP7pP.js"
+    "/build/assets/LegacyNoIndex-BSjGbDzl.js"
   ],
   "resources/js/Pages/Results/PerformanceComparisonChart.jsx": [
     "/build/assets/PerformanceComparisonChart-aVBoXbYe.js"
@@ -516,7 +516,7 @@
     "/build/assets/TopperStrategyMarquee-eupUWw1G.js"
   ],
   "resources/js/Pages/Reviews/Index.tsx": [
-    "/build/assets/Index-vTjXo-YN.js"
+    "/build/assets/Index-uAW5ohKJ.js"
   ],
   "resources/js/Pages/Reviews/components/AiSearchModal.tsx": [
     "/build/assets/AiSearchModal-CIqeFegw.js"
@@ -558,10 +558,10 @@
     "/build/assets/FactCheckingPolicy-D0-S_wJn.js"
   ],
   "resources/js/Pages/Static/FeeStructure.jsx": [
-    "/build/assets/FeeStructure-D2TjjzRb.js"
+    "/build/assets/FeeStructure-C2FNY_7k.js"
   ],
   "resources/js/Pages/Static/Jaipur.jsx": [
-    "/build/assets/Jaipur-U080YDMV.js"
+    "/build/assets/Jaipur-sOgv7uny.js"
   ],
   "resources/js/Pages/Static/Privacy.jsx": [
     "/build/assets/Privacy-Dnrw2lRn.js"
@@ -573,7 +573,7 @@
     "/build/assets/Index-uFS-lawD.js"
   ],
   "resources/js/Pages/User/Show.jsx": [
-    "/build/assets/Show-DzXPLM0Y.js"
+    "/build/assets/Show-CcCkjTFN.js"
   ],
   "resources/js/Pages/Welcome.jsx": [
     "/build/assets/Welcome-wU6HsVZ2.js"

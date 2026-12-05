@@ -8,6 +8,7 @@
     <title>{{ $story->title }}</title>
     <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
     <meta name="description" content="{{ $story->description ?: 'Web story about ' . $story->title }}">
+    <meta name="robots" content="noindex, nofollow">
     <link rel="canonical" href="{{ url()->current() }}">
     
     @php

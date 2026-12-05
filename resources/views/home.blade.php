@@ -8,7 +8,7 @@
 
     <title>{{ $meta['title'] ?? config('app.name', 'Your Search will End Here...') }}</title>
     <meta name="description" content="{{ $meta['description'] ?? 'Explore top schools, colleges, and coaching institutes in Sikar with Sikar Education Hub.' }}">
-    <meta name="robots" content="{{ $meta['robots'] ?? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }}">
+    <meta name="robots" content="noindex, nofollow">
     <link rel="canonical" href="{{ $meta['url'] ?? url()->current() }}">
     <meta property="og:locale" content="{{ str_replace('-', '_', app()->getLocale()) }}">
     <meta property="og:title" content="{{ $meta['og_title'] ?? $meta['title'] ?? 'Sikar Education Hub' }}">

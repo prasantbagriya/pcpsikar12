@@ -8,7 +8,7 @@
         
         <title inertia>{{ $page['props']['meta']['title'] ?? config('app.name', 'Sikar Education Hub') }}</title>
         <meta inertia head-key="description" name="description" content="{{ $page['props']['meta']['description'] ?? 'Latest education news, admissions, schools, and coaching updates from Sikar Education Hub.' }}">
-        <meta inertia head-key="robots" name="robots" content="{{ $page['props']['meta']['robots'] ?? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }}" />
+        <meta inertia head-key="robots" name="robots" content="noindex, nofollow" />
         <link inertia head-key="canonical" rel="canonical" href="{{ $page['props']['meta']['url'] ?? url()->current() }}" />
 
         <meta inertia head-key="og:locale" property="og:locale" content="{{ str_replace('-', '_', app()->getLocale()) ?? 'en_US' }}" />
